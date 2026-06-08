@@ -21,6 +21,9 @@ ALIASES=(
     "lxc=sudo lxc"
     "reboot=sudo reboot"
     "poweroff=sudo poweroff"
+    "update=sudo apt update"
+    "upgrade=sudo apt upgrade"
+    "install=sudo apt install"
 )
 
 # =============================================================================
