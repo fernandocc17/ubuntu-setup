@@ -20,15 +20,11 @@ warn()    { echo -e "${YELLOW}[WARN]${NC}  $*"; }
 # Delay wraps the exec in a sleep so it doesn't all slam at login simultaneously
 # =============================================================================
 AUTOSTART_APPS=(
-    "Superproductivity|superproductivity|Task manager|3"
-    "Thunderbird|thunderbird|Email client|5"
-    "Mattermost|mattermost-desktop|Team messaging|7"
-    "Firefox|firefox|Web browser|8"
-    "Gemini|gemini-desktop|Gemini AI desktop|10"
-    "Claude|claude-desktop|Claude AI desktop|12"
-    "Obsidian|obsidian|Knowledge base|14"
-    "WhatsApp|whatsapp-linux-app|WhatsApp desktop|16"
-    "Bitwarden|bitwarden|Password manager|2"
+    "Mattermost|mattermost-desktop|Team messaging|8"
+    "PyCharm|pycharm|Python IDE|14"
+    "Superproductivity|superproductivity|Task manager|20"
+    "Thunderbird|thunderbird|Email client|20"
+    "WhatsApp|whatsapp-linux-app|WhatsApp desktop|20"
 )
 
 # =============================================================================
